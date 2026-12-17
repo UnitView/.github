@@ -1,30 +1,29 @@
 # Security policy
 
-The published policy is at <https://unitview.app/trust#disclosure>. This file and that page say the same thing.
+The published policy is at <https://unitview.app/trust#disclosure>. This file repeats it word for word; if they ever differ, the Trust page is the one that counts.
 
-## Reporting a vulnerability
+There is no paid bounty. Every report is read and answered, and researchers are credited where they want to be.
 
-Please don't open a public issue. Email **security@unitview.app** instead.
+**In scope**
 
-Include what you can of:
+- unitview.app and its subdomains
+- unitview.cloud and tenant workspaces
+- api.unitview.app
 
-- what the vulnerability is and what it lets someone do
-- steps to reproduce it, or a proof of concept (no live exploitation against production systems)
-- the affected component and version, if you know them
-- any mitigation you'd suggest
+**Out of scope**
 
-## What happens next
+- Denial-of-service, volumetric or load testing
+- Social engineering of our staff, customers or vendors
+- Physical attacks against offices or infrastructure providers
+- Findings that only affect out-of-date browsers
+- Missing hardening headers with no demonstrable exploit
+- Reports generated solely by an automated scanner, without validation
 
-1. **Acknowledgement** within 3 business days.
-2. **Assessment** within 10 business days: we confirm whether the issue is valid and rate its severity with CVSS.
-3. **Fix:** critical issues within 7 days, high within 30 days, medium and low within 90 days.
-4. **Disclosure:** please allow 90 days before publishing. We disclose publicly once a fix is released, and credit you if you'd like.
-5. **Safe harbor:** good-faith research within this policy won't lead to legal action from us.
+**Response targets.** Acknowledgement within 3 business days, assessment within 10, and updates until the report is closed.
 
-We support security fixes for the latest production release only.
+**Safe harbor.** Research conducted in good faith within this policy will not lead to legal action from us. Stay within scope, do not access other customers’ data, and do not degrade the service.
 
-## Out of scope
+**Disclosure.** Please allow 90 days before publishing. If a fix ships sooner we will say so, and we can coordinate an announcement.
 
-- other vendors' own infrastructure (Polar, Cloudflare, Resend and others)
-- findings from automated scanners without evidence that they can be exploited
-- social engineering and physical attacks
+Report to [security@unitview.app](mailto:security@unitview.app). Machine-readable policy at [/.well-known/security.txt](https://unitview.app/.well-known/security.txt).
+
