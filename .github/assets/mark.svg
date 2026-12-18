@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="140 186 150 150" role="img" aria-label="UnitView">
+  <path d="M 167 186 H 263 C 278 186, 290 198, 290 213 V 309 C 290 324, 278 336, 263 336 H 167 C 152 336, 140 324, 140 309 V 213 C 140 198, 152 186, 167 186 Z" fill="#06052A"/>
+  <g transform="rotate(-7.27 215 261)">
+    <path d="M 176 279 C 197 243, 224 243, 254 279" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round"/>
+    <path d="M 176 246 C 203 279, 227 279, 254 246" fill="none" stroke="#FFB800" stroke-width="15" stroke-linecap="round"/>
+  </g>
+</svg>
