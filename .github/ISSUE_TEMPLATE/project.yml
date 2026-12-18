@@ -1,0 +1,52 @@
+name: Project
+description: Cross-repository or multi-step work, tracked through sub-issues.
+title: 'UV-### · '
+labels: ['type:project']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A project issue holds no work itself: each piece of work is a sub-issue in the repository that does it. It closes when every sub-issue is closed and every Docs impact box is ticked.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What is true when the project is finished, and why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What is in, and what is explicitly out.
+    validations:
+      required: true
+  - type: textarea
+    id: subissues
+    attributes:
+      label: Sub-issues
+      description: Add them as GitHub sub-issues once created. List the planned pieces here until then.
+    validations:
+      required: false
+  - type: input
+    id: plan
+    attributes:
+      label: Plan page
+      description: Link to the design page, only when the work needs design. Removed or folded into reference pages when the project closes.
+    validations:
+      required: false
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+    validations:
+      required: true
+  - type: textarea
+    id: docs
+    attributes:
+      label: Docs impact
+      description: One checkbox per page that must change. The project closes only when every box is ticked.
+      value: |
+        - [ ] 
+    validations:
+      required: true
