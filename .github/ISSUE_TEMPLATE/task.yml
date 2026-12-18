@@ -1,0 +1,36 @@
+name: Task
+description: One piece of work, done in this repository.
+title: 'UV-### · '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Title: `UV-### · <title>`. Leave `UV-###` as it is if you do not know the next id; it is filled in for you.
+  - type: textarea
+    id: what
+    attributes:
+      label: What and why
+      description: The problem or the change, and why it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: The observable result that closes this issue.
+    validations:
+      required: true
+  - type: textarea
+    id: docs
+    attributes:
+      label: Docs impact
+      description: The pages expected to change (internal docs, customer docs, README, CLAUDE.md, skills, env contract), or "none" with a reason.
+    validations:
+      required: true
+  - type: textarea
+    id: refs
+    attributes:
+      label: Refs
+      description: Related issues, pull requests, decisions or findings.
+    validations:
+      required: false
