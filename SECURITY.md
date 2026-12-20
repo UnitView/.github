@@ -8,7 +8,8 @@ There is no paid bounty. Every report is read and answered, and researchers are 
 
 - unitview.app and its subdomains
 - unitview.cloud and tenant workspaces
-- api.unitview.app
+- api.unitview.cloud, the public API (including `/connect/*`)
+- api.unitview.app, a legacy host being retired
 
 **Out of scope**
 
