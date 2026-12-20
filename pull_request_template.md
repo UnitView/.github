@@ -1,12 +1,18 @@
 ## What changed and why
 
-<!-- One or two sentences. Link the UV-### item if there is one. -->
+<!-- One or two sentences. -->
+
+Fixes #
 
 ## How it was checked
 
 <!-- The commands you ran and what they showed. -->
 
-## Contracts
+## Docs
 
-- [ ] No change to a published contract (`@unitview/themis`, `iris-api`, `atlas-api`, the env contract)
-- [ ] Or: the change is additive, or the version is bumped and the consumers are listed below
+Docs: <!-- what you updated, or "none" and why -->
+
+## Compatibility
+
+- [ ] No breaking change for anything that depends on this repository
+- [ ] Or: the change is additive, or the version is bumped and the affected consumers are listed above
